@@ -1,7 +1,6 @@
 # LLM RAG Papers
 
-A fully local, private Retrieval-Augmented Generation (RAG) pipeline for querying AI research papers in plain English. No cloud, no API costs — everything runs on your machine.
-
+A fully local, private Retrieval-Augmented Generation (RAG) pipeline for querying AI research papers in plain English.
 ---
 
 ## Table of Contents
